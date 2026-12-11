@@ -2,7 +2,7 @@
 
 A practical threat model and adoption checklist for deploying large language models inside legal practice, where client confidentiality, privilege, and auditability are non-negotiable.
 
-> Maintained by [Rich Berman](https://github.com/granolacowboy) / [MHSB Solutions](https://github.com/MHSBai). Issues and PRs welcome.
+> Maintained by [Richard Berman](https://github.com/granolacowboy) / [MHSB Solutions](https://github.com/MHSBai). Issues and PRs welcome.
 
 **How to use this:** read it live at [mhsbai.github.io/llm-security-for-law-firms](https://mhsbai.github.io/llm-security-for-law-firms/), or print it and adopt the checklist as an internal standard you run through before signing off on an AI deployment.
 
