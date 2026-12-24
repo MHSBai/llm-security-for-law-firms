@@ -54,6 +54,16 @@ This checklist is written to support (not replace) counsel's own analysis under 
 
 - **[intake-triage-mcp](https://github.com/granolacowboy/intake-triage-mcp):** a reference implementation of the determinism and provenance principles above for legal intake.
 
+## Published by MHSB Solutions
+
+This guide is published by MHSB Solutions. Related sites:
+
+- [MHSB Solutions](https://www.mhsbsolutions.com/?utm_source=mhsbai.github.io&utm_medium=referral&utm_campaign=family)
+- [Efficient Esq.](https://efficient.esq/?utm_source=mhsbai.github.io&utm_medium=referral&utm_campaign=family)
+- [LexLab Systems](https://lexlabsystems.com/?utm_source=mhsbai.github.io&utm_medium=referral&utm_campaign=family)
+- [legalai.help](https://legalai.help/?utm_source=mhsbai.github.io&utm_medium=referral&utm_campaign=family)
+- [legalaicompliance.help](https://legalaicompliance.help/?utm_source=mhsbai.github.io&utm_medium=referral&utm_campaign=family)
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
